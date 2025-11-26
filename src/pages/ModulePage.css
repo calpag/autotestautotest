@@ -1,0 +1,351 @@
+.module-page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 32px;
+  font-size: 14px;
+}
+
+.breadcrumb a {
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.breadcrumb a:hover {
+  color: var(--accent-primary);
+}
+
+.breadcrumb-separator {
+  color: var(--text-muted);
+}
+
+.breadcrumb-current {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Module Header */
+.module-header {
+  text-align: center;
+  padding-bottom: 48px;
+  margin-bottom: 48px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.module-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent-primary);
+  margin-bottom: 20px;
+}
+
+.module-icon-large {
+  font-size: 64px;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 20px rgba(122, 162, 247, 0.3));
+}
+
+.module-page .module-title {
+  font-size: clamp(28px, 5vw, 40px);
+  font-weight: 800;
+  color: var(--text-bright);
+  margin-bottom: 16px;
+}
+
+.module-page .module-description {
+  font-size: 18px;
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.module-meta {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.meta-icon {
+  font-size: 18px;
+}
+
+/* Weeks Container */
+.weeks-container {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.week-section {
+  position: relative;
+}
+
+.week-title {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-bright);
+  margin-bottom: 24px;
+}
+
+.week-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: var(--gradient-primary);
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--bg-primary);
+}
+
+/* Lessons List */
+.lessons-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lesson-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.lesson-card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--gradient-primary);
+  border-radius: 3px 0 0 3px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.lesson-card:hover {
+  border-color: var(--accent-primary);
+  background: var(--bg-hover);
+  transform: translateX(8px);
+}
+
+.lesson-card:hover::before {
+  opacity: 1;
+}
+
+.lesson-card.practice {
+  border-color: rgba(158, 206, 106, 0.3);
+}
+
+.lesson-card.practice::before {
+  background: var(--gradient-success);
+}
+
+.lesson-card.practice:hover {
+  border-color: var(--accent-success);
+}
+
+.lesson-index {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: var(--bg-hover);
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.lesson-card.practice .lesson-index {
+  background: rgba(158, 206, 106, 0.15);
+  color: var(--accent-success);
+}
+
+.lesson-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.lesson-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.lesson-description {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.lesson-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.lesson-arrow {
+  color: var(--text-muted);
+  font-size: 18px;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.lesson-card:hover .lesson-arrow {
+  color: var(--accent-primary);
+  transform: translateX(4px);
+}
+
+.lesson-card.practice:hover .lesson-arrow {
+  color: var(--accent-success);
+}
+
+/* Module Navigation */
+.module-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 64px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border-color);
+}
+
+.nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  color: var(--text-primary);
+  transition: all 0.3s ease;
+  max-width: 300px;
+}
+
+.nav-btn:hover {
+  border-color: var(--accent-primary);
+  background: var(--bg-hover);
+}
+
+.nav-btn.next {
+  text-align: right;
+  margin-left: auto;
+}
+
+.nav-arrow {
+  font-size: 20px;
+  color: var(--accent-primary);
+  transition: transform 0.3s ease;
+}
+
+.nav-btn.prev:hover .nav-arrow {
+  transform: translateX(-4px);
+}
+
+.nav-btn.next:hover .nav-arrow {
+  transform: translateX(4px);
+}
+
+.nav-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.nav-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.nav-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Not Found */
+.not-found {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.not-found h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+  .lesson-card {
+    flex-wrap: wrap;
+    padding: 16px;
+  }
+
+  .lesson-meta {
+    width: 100%;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-color);
+  }
+
+  .lesson-arrow {
+    display: none;
+  }
+
+  .module-nav {
+    flex-direction: column;
+  }
+
+  .nav-btn {
+    max-width: none;
+  }
+
+  .nav-btn.next {
+    text-align: left;
+    flex-direction: row-reverse;
+  }
+}
+
